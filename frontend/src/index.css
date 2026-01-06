@@ -1,0 +1,80 @@
+:root {
+    /* Typography */
+    --font-primary: -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'SF Pro Text', 'Segoe UI', Roboto, sans-serif;
+    --font-sans: system-ui, Avenir, Helvetica, Arial, sans-serif;
+
+    /* THEME: Light Mode Colors */
+    --color-bg-light: #f8f9fa; /* Very light gray for body */
+    --color-bg-white: #ffffff; /* White for cards and sections */
+    --color-text-dark: #343a40; /* Primary text color */
+    --color-text-headings: #264653; /* Dark blue for headings */
+    --color-border-subtle: rgba(0,0,0,0.08);
+
+    /* Brand Colors */
+    --color-bg-dark-blue: #264653;
+    --color-bg-teal: #2a9d8f;
+    --color-bg-deep-navy: #001f3f;
+    --color-accent-purple: #8b5cf6;
+    --color-accent-indigo: #6366f1;
+    --color-accent-orange: #f4a261;
+
+    /* Spacing & Radius */
+    --radius-sm: 8px;
+    --radius-md: 16px;
+    --radius-full: 50px;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2rem;
+
+    /* Shadows */
+    --shadow-md: 0 4px 15px rgba(0,0,0,0.08);
+    --shadow-lg: 0 8px 30px rgba(0,0,0,0.12);
+    --shadow-glow-teal: 0 0 20px rgba(42,157,143,0.5);
+    --backdrop-blur: blur(10px);
+
+    color-scheme: light;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+    font-family: var(--font-primary), var(--font-sans);
+    margin: 0;
+    color: var(--color-text-dark);
+    background-color: var(--color-bg-light);
+    line-height: 1.6;
+    letter-spacing: 0.01em;
+    font-weight: 400;
+    min-height: 100vh;
+}
+
+/* Links */
+a { font-weight: 500; color: var(--color-accent-indigo); text-decoration: none; }
+a:hover { color: var(--color-accent-purple); }
+
+/* Buttons */
+button, .btn {
+    border-radius: var(--radius-sm);
+    border: 1px solid transparent;
+    padding: 0.6em 1.2em;
+    font-size: 1rem;
+    font-weight: 600;
+    background-color: var(--color-bg-white);
+    color: var(--color-text-dark);
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+button:hover, .btn:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+.btn-primary { background: linear-gradient(135deg, var(--color-bg-dark-blue), var(--color-bg-teal)); color: #fff; border-radius: var(--radius-full); padding: 0.7em 1.6em; }
+.btn-outline { background: transparent; border: 1px solid var(--color-bg-dark-blue); color: var(--color-bg-dark-blue); }
+
+/* Forms */
+input, select, textarea { padding: 12px; border-radius: var(--radius-sm); border: 1px solid #ced4da; background: #fff; box-sizing: border-box; font-family: var(--font-primary); }
+input:focus, select:focus, textarea:focus { outline: none; border-color: var(--color-bg-teal); box-shadow: 0 0 0 3px rgba(42,157,143,0.12); }
+
+h1, h2, h3, h4 { font-weight: 700; letter-spacing: -0.02em; line-height: 1.2; color: var(--color-text-headings); }
+
+/* Utility */
+.container { max-width: 1280px; margin: 0 auto; padding: 2rem; }
+.card { background: var(--color-bg-white); box-shadow: var(--shadow-md); border-radius: var(--radius-md); padding: 2rem; }
+
+@keyframes fadeSlide { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
